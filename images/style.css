@@ -1,0 +1,1404 @@
+* {
+    margin: 0;
+    padding: 2p;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+body {
+    font-family: "Inter", Arial, sans-serif;
+    color: #111;
+    background: #fff;
+    overflow-x: hidden;
+    min-height: 100vh;
+    -webkit-tap-highlight-color: transparent;
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input {
+    font-family: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+    outline: 2px solid #111;
+    outline-offset: 3px;
+}
+
+
+/* ================= TOP OFFER ================= */
+
+.top-offer {
+    width: 100%;
+    height: 32px;
+    background: #000;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: .5px;
+}
+
+
+/* ================= DESKTOP NAVBAR ================= */
+
+.navbar {
+    width: 100%;
+    height: 92px;
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    align-items: center;
+    position: relative;
+    z-index: 20;
+    padding: 0 28px;
+}
+
+
+/* LOGO */
+
+.logo {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-shrink: 0;
+}
+
+.logo img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+}
+
+
+/* MAIN MENU */
+
+.desktop-menu {
+    position: absolute;
+    left: 50%;
+    bottom: 18px;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    white-space: nowrap;
+}
+
+.desktop-menu a {
+    font-size: 11px;
+    font-weight: 700;
+    color: #111;
+}
+
+.desktop-menu a:hover {
+    text-decoration: underline;
+}
+
+
+/* TOP RIGHT LINKS */
+
+.small-links {
+    position: absolute;
+    top: 10px;
+    right: 28px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.small-links a {
+    font-size: 8px;
+    color: #555;
+    white-space: nowrap;
+}
+
+.small-links a:hover {
+    text-decoration: underline;
+}
+
+
+/* NAV RIGHT */
+
+.nav-right {
+    margin-left: auto;
+    align-self: flex-end;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+
+/* SEARCH */
+
+.search-box {
+    width: 130px;
+    height: 32px;
+    background: #f5f5f5;
+    display: flex;
+    align-items: center;
+    padding: 0 9px;
+}
+
+.search-box input {
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 12px;
+}
+
+.search-box span {
+    font-size: 21px;
+    line-height: 1;
+}
+
+
+/* NAV ICONS */
+
+.nav-icon {
+    width: 20px;
+    height: 20px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* ================= MOBILE NAVBAR ================= */
+
+.mobile-navbar {
+    display: none;
+}
+
+
+/* ================= HERO ================= */
+
+.hero {
+    position: relative;
+    border-radius: 12px;
+    padding: 15px;
+    background: #fff;
+}
+
+.hero img {
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+    display: block;
+}
+
+.hero-content {
+    position: absolute;
+    left: 5%;
+    bottom: 60px;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.hero-title {
+    background: #fff;
+    padding: 9px 14px;
+    font-family: "Anton", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    line-height: 1.2;
+}
+
+.hero-subtitle {
+    background: #fff;
+    padding: 5px 8px;
+    margin-top: 7px;
+    font-size: 16px;
+    line-height: 1.3;
+}
+
+.shop-button {
+    margin-top: 22px;
+    min-height: 50px;
+    padding: 7px 15px;
+    background: #fff;
+    border: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    font-size: 12px;
+    font-weight: 700;
+    box-shadow: 3px 3px 0 #d2caca;
+    transition: .2s ease;
+    white-space: nowrap;
+}
+
+.shop-button:hover {
+    background: #111;
+    color: #fff;
+    box-shadow: 3px 3px 0 #777;
+}
+
+.shop-button span {
+    font-size: 23px;
+}
+
+
+/* ================= GENERAL SECTIONS ================= */
+
+.products-section,
+.wardrobe-section,
+.dropped-section,
+.clothing-section,
+.football-section {
+    width: 100%;
+    padding: 35px 9%;
+}
+
+
+/* ================= SECTION HEADING ================= */
+
+.section-heading {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 18px;
+}
+
+.section-card:hover {
+    border: 2px solid #000;
+}
+
+.section-heading h2 {
+    font-family: "Anton", sans-serif;
+    font-size: 30px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    line-height: 1.2;
+}
+
+.section-heading a {
+    flex-shrink: 0;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+
+/* ================= CATEGORY BUTTONS ================= */
+
+.category-buttons {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 18px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-bottom: 5px;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+}
+
+.category-buttons::-webkit-scrollbar {
+    display: none;
+}
+
+.category-buttons button {
+    flex: 0 0 auto;
+    background: #fff;
+    border: 1px solid #bbb;
+    padding: 9px 13px;
+    white-space: nowrap;
+    font-size: 12px;
+    transition: .2s ease;
+}
+
+.category-buttons button:hover {
+    background: #f2f2f2;
+}
+
+.category-buttons button.active {
+    background: #000;
+    color: #fff;
+    border-color: #000;
+}
+
+
+/* ================= CAROUSEL WRAPPER ================= */
+
+.carousel-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+
+/* ================= HORIZONTAL CONTAINERS ================= */
+
+.product-container,
+.dropped-container,
+.football-container {
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 5px 0 15px;
+    scroll-behavior: smooth;
+    scroll-snap-type: x proximity;
+    scrollbar-width: thin;
+    -webkit-overflow-scrolling: touch;
+}
+
+.product-container::-webkit-scrollbar,
+.dropped-container::-webkit-scrollbar,
+.football-container::-webkit-scrollbar {
+    height: 7px;
+}
+
+.product-container::-webkit-scrollbar-track,
+.dropped-container::-webkit-scrollbar-track,
+.football-container::-webkit-scrollbar-track {
+    background: #eee;
+}
+
+.product-container::-webkit-scrollbar-thumb,
+.dropped-container::-webkit-scrollbar-thumb,
+.football-container::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 10px;
+}
+
+
+/* ================= CAROUSEL ARROWS ================= */
+
+.carousel-arrow {
+    position: absolute;
+    top: 43%;
+    transform: translateY(-50%);
+    z-index: 5;
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 50%;
+    background: #fff;
+    color: #111;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    font-weight: 400;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, .2);
+    cursor: pointer;
+    user-select: none;
+}
+
+.carousel-arrow.prev {
+    left: 10px;
+}
+
+.carousel-arrow.next {
+    right: 10px;
+}
+
+.carousel-arrow:hover {
+    background: #000;
+    color: #fff;
+}
+
+
+/* ================= PRODUCT CARD ================= */
+
+.product-card {
+    flex: 0 0 calc(25% - 9px);
+    min-width: 250px;
+    scroll-snap-align: start;
+}
+
+.product-card:hover {
+    border: 2.5px solid #000;
+}
+
+.product-image {
+    position: relative;
+    width: 100%;
+    background: #f1f2f3;
+    overflow: hidden;
+}
+
+.product-image img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    transition: transform .35s ease;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.04);
+}
+
+.heart {
+    position: absolute;
+    top: 12px;
+    right: 13px;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, .9);
+    border-radius: 50%;
+    font-size: 23px;
+    line-height: 1;
+}
+
+.price {
+    margin-top: 11px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.product-card h3 {
+    margin-top: 7px;
+    font-size: 8px;
+    font-weight: 600;
+    text-transform: uppercase;
+    line-height: 1.5;
+}
+
+.product-type {
+    margin-top: 7px;
+    color: #777;
+    font-size: 10px;
+}
+
+
+/* ================= WARDROBE ================= */
+
+.wardrobe-section {
+    padding-top: 35px;
+}
+
+.wardrobe-card:hover {
+    border: 2.5px solid #000;
+}
+
+.wardrobe-grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5px;
+}
+
+.wardrobe-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.wardrobe-card img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    transition: transform .35s ease;
+}
+
+.wardrobe-card:hover img {
+    transform: scale(1.04);
+}
+
+.wardrobe-card span {
+    position: absolute;
+    left: 10px;
+    bottom: 10px;
+    background: #fff;
+    padding: 6px 9px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+
+/* ================= ADISTAR ================= */
+
+.adistar {
+    position: relative;
+    width: calc(100% - 24px);
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.adistar > img {
+    display: block;
+    width: 100%;
+    height: 650px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.adistar-content {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.adistar-content h2,
+.adistar-content p {
+    display: none;
+}
+
+.adistar-shop-button {
+    position: absolute !important;
+    left: 95px !important;
+    bottom: 33px !important;
+    right: auto !important;
+    top: auto !important;
+    transform: none !important;
+    pointer-events: auto;
+    width: 135px;
+    min-height: 50px;
+    margin: 0 !important;
+    padding: 0 15px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    background: #e6e4e4;
+    color: #0b0909;
+    border: none;
+    font-size: 10px;
+    font-weight: 700;
+    box-shadow: 5px 5px 0 #e3e0e0;
+    transition: 0.2s ease;
+    white-space: nowrap;
+    z-index: 999;
+}
+.adistar-button span {
+    font-size: 5px;
+}
+
+
+/* ================= JUST DROPPED ================= */
+
+.dropped-card {
+    flex: 0 0 300px;
+    scroll-snap-align: start;
+}
+
+.dropped-card:hover {
+    border: 2px solid #000;
+}
+
+.dropped-card img {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+}
+
+.dropped-card h3 {
+    margin-top: 12px;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.dropped-card p {
+    margin-top: 8px;
+    color: #555;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.dropped-card a {
+    display: inline-block;
+    margin-top: 18px;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+
+/* ================= FOOTBALL ================= */
+
+.football-card {
+    flex: 0 0 250px;
+    border: 1px solid transparent;
+    scroll-snap-align: start;
+    cursor: pointer;
+    transition: border .2s ease;
+}
+
+.football-card:hover {
+    border: 2px solid #000;
+}
+
+.football-card img {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+}
+
+.football-card h3 {
+    margin-top: 12px;
+    font-size: 11px;
+    line-height: 1.4;
+}
+
+.football-card p {
+    margin-top: 7px;
+    color: #555;
+    font-size: 9px;
+    line-height: 1.5;
+}
+
+.football-card a {
+    font-size: 10px;
+    font-weight: 700;
+    display: inline-block;
+    text-decoration: underline;
+}
+
+
+/* ================= LINK COLUMNS ================= */
+
+.link-columns {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 50px;
+    padding: 40px 9%;
+    border-top: 1px solid #e5e5e5;
+    text-align: left;
+    justify-items: start;
+}
+
+.link-col h4 {
+    margin-bottom: 18px;
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: .5px;
+    text-transform: uppercase;
+    color: #111;
+    text-align: left;
+}
+
+.link-col a {
+    display: block;
+    margin-bottom: 14px;
+    font-size: 8px;
+    color: #333;
+    line-height: 1.4;
+    text-decoration: none;
+    text-align: left;
+    width: 100%;
+}
+
+.link-col a:hover {
+    text-decoration: underline;
+}
+
+
+/* ================= INFORMATION ================= */
+
+.info-section {
+    width: 100%;
+    background: #000;
+    color: #fff;
+    padding: 60px 15%;
+}
+
+.info-section h2 {
+    max-width: 780px;
+    margin: 0 auto 30px;
+    text-align: center;
+    font-family: "Anton", "Arial Narrow", sans-serif;
+    font-size: 32px;
+    font-weight: 400;
+    letter-spacing: 1.5px;
+    line-height: 1.3;
+    text-transform: uppercase;
+}
+
+.info-section p {
+    max-width: 780px;
+    margin: 0 auto 20px;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.adidas-logo {
+    margin-top: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.adidas-logo img {
+    width: auto;
+    height: 60px;
+    object-fit: contain;
+}
+
+
+/* ================= MEMBERSHIP ================= */
+
+.membership {
+    width: 100%;
+    min-height: 105px;
+    padding: 28px 40px;
+    background: #42866e;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 45px;
+    text-align: center;
+}
+
+.membership h2 {
+    font-family: "Anton", sans-serif;
+    font-size: 22px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    line-height: 1.3;
+}
+
+.membership button {
+    flex-shrink: 0;
+    min-height: 45px;
+    padding: 12px 18px;
+    background: #fff;
+    border: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    font-size: 11px;
+    font-weight: 700;
+    box-shadow: 2px 2px 0 #777;
+}
+
+.membership button:hover {
+    background: #111;
+    color: #fff;
+}
+
+.membership button span {
+    font-size: 18px;
+}
+
+
+/* ================= FOOTER ================= */
+
+.footer {
+    width: 100%;
+    background: #000;
+    color: #fff;
+    padding-top: 35px;
+}
+
+.footer-container {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 30px;
+    padding: 0 6%;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.footer-column h3 {
+    margin-bottom: 16px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.footer-column a {
+    margin-bottom: 11px;
+    font-size: 9px;
+    line-height: 1.4;
+}
+
+.footer-column a:hover {
+    text-decoration: underline;
+}
+
+.instagram {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* ================= FOOTER BOTTOM ================= */
+
+.footer-bottom {
+    width: 100%;
+    margin-top: 30px;
+    padding: 18px 6%;
+    border-top: 1px solid #444;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    text-align: center;
+    font-size: 9px;
+    line-height: 1.8;
+}
+
+
+/* ================= FEEDBACK ================= */
+
+.feedback {
+    position: fixed;
+    top: 50%;
+    right: 0;
+    transform: rotate(-90deg) translateY(-100%);
+    transform-origin: right top;
+    z-index: 100;
+    background: #eee;
+    padding: 10px 20px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+
+/* ================= TABLET ================= */
+
+@media (max-width: 1100px) {
+
+    .navbar {
+        height: 105px;
+        padding: 0 20px;
+    }
+
+    .desktop-menu {
+        gap: 18px;
+    }
+
+    .desktop-menu a {
+        font-size: 10px;
+    }
+
+    .nav-right {
+        display: none;
+    }
+
+    .hero img {
+        height: auto;
+        aspect-ratio: 3 / 1;
+        object-fit: cover;
+    }
+
+    .product-card {
+        flex: 0 0 calc(33.333% - 8px);
+        min-width: 230px;
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .info-section {
+        padding: 55px 10%;
+    }
+
+    .adistar-content {
+        width: 55%;
+        padding-left: 25px;
+    }
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 600px) {
+
+    .top-offer {
+        height: 30px;
+        font-size: 9px;
+    }
+
+    .navbar {
+        display: none;
+    }
+
+    .mobile-navbar {
+        width: 100%;
+        height: 62px;
+        padding: 0 14px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        background: #fff;
+        border-bottom: 1px solid #ddd;
+        position: sticky;
+        top: 0;
+        z-index: 50;
+    }
+
+    .mobile-icon {
+        width: 25px;
+        height: 25px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        font-size: 24px;
+        font-weight: 300;
+    }
+
+    .mobile-logo {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0;
+    }
+
+    .mobile-logo strong {
+        font-size: 34px;
+        letter-spacing: -7px;
+    }
+
+    .mobile-icon small {
+        position: absolute;
+        top: -5px;
+        right: -5px;
+        width: 15px;
+        height: 15px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #42866e;
+        color: #fff;
+        border-radius: 50%;
+        font-size: 9px;
+        font-weight: 700;
+    }
+
+
+    /* HERO */
+
+    .hero {
+        padding: 8px 8px 0;
+    }
+
+    .hero img {
+        width: 100%;
+        height: 500px;
+        object-fit: cover;
+        object-position: center;
+        display: block;
+    }
+
+    .hero-content {
+        left: 20px;
+        right: 20px;
+        bottom: 35px;
+    }
+
+    .hero-title {
+        font-size: 20px;
+        letter-spacing: 1.5px;
+        padding: 8px 10px;
+    }
+
+    .hero-subtitle {
+        margin-top: 7px;
+        padding: 6px 8px;
+        font-size: 13px;
+    }
+
+    .shop-button {
+        min-height: 46px;
+        margin-top: 18px;
+        padding: 12px 18px;
+        font-size: 14px;
+        gap: 18px;
+    }
+
+
+    /* SECTIONS */
+
+    .products-section,
+    .wardrobe-section,
+    .dropped-section,
+    .clothing-section,
+    .football-section {
+        padding: 38px 15px;
+    }
+
+    .section-heading {
+        align-items: flex-end;
+        margin-bottom: 17px;
+    }
+
+    .section-heading h2 {
+        font-size: 23px;
+        line-height: 1.25;
+    }
+
+    .section-heading a {
+        font-size: 10px;
+    }
+
+
+    /* CATEGORIES */
+
+    .category-buttons {
+        gap: 6px;
+        margin-bottom: 14px;
+    }
+
+    .category-buttons button {
+        padding: 7px 10px;
+        font-size: 10px;
+    }
+
+
+    /* PRODUCTS */
+
+    .product-container {
+        gap: 10px;
+    }
+
+    .product-card {
+        flex: 0 0 70vw;
+        min-width: 70vw;
+    }
+
+    .heart {
+        top: 10px;
+        right: 10px;
+        width: 30px;
+        height: 30px;
+        font-size: 21px;
+    }
+
+    .price {
+        margin-top: 9px;
+        font-size: 11px;
+    }
+
+    .product-card h3 {
+        font-size: 10px;
+        line-height: 1.45;
+    }
+
+    .product-type {
+        font-size: 9px;
+    }
+
+
+    /* CAROUSEL ARROWS */
+
+    .carousel-arrow {
+        width: 34px;
+        height: 34px;
+        font-size: 20px;
+    }
+
+    .carousel-arrow.prev {
+        left: 5px;
+    }
+
+    .carousel-arrow.next {
+        right: 5px;
+    }
+
+
+    /* WARDROBE */
+
+    .wardrobe-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 5px;
+    }
+
+    .wardrobe-card span {
+        left: 8px;
+        bottom: 8px;
+        padding: 5px 7px;
+        font-size: 10px;
+    }
+
+
+    /* ADISTAR MOBILE */
+
+    .adistar {
+        width: calc(100% - 16px);
+    }
+
+    .adistar > img {
+        height: 500px;
+        object-position: center;
+        object-fit: cover;
+    }
+
+    .adistar-content {
+        position: absolute;
+        top: 0;
+        right: 0;
+        bottom: 30px;
+        left: auto;
+        width: 58%;
+        padding-left: 15px;
+        padding-right: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-end;
+        text-align: left;
+    }
+
+    .adistar-content h2 {
+        font-size: 35px;
+        letter-spacing: 2px;
+    }
+
+    .adistar-content p {
+        font-size: 14px;
+    }
+
+    .adistar-content .shop-button {
+        position: static;
+        width: 135px;
+        height: 62px;
+        margin-top: 20px;
+        margin-left: 0;
+        padding: 0 15px;
+        font-size: 10px;
+    }
+   
+
+
+    /* DROPPED + FOOTBALL */
+
+    .dropped-container,
+    .football-container {
+        gap: 10px;
+    }
+
+    .dropped-card,
+    .football-card {
+        flex: 0 0 80vw;
+        min-width: 80vw;
+    }
+
+    .dropped-card h3,
+    .football-card h3 {
+        font-size: 11px;
+    }
+
+    .dropped-card p,
+    .football-card p {
+        font-size: 10px;
+    }
+
+
+    /* LINK COLUMNS */
+
+    .link-columns {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+        padding: 30px 20px;
+    }
+
+    .link-col h4 {
+        font-size: 11px;
+        margin-bottom: 10px;
+    }
+
+    .link-col a {
+        font-size: 11px;
+        margin-bottom: 8px;
+    }
+
+
+    /* INFORMATION */
+
+    .info-section {
+        padding: 45px 22px;
+    }
+
+    .info-section h2 {
+        margin-bottom: 25px;
+        font-size: 21px;
+        line-height: 1.35;
+    }
+
+    .info-section p {
+        margin-bottom: 17px;
+        font-size: 10px;
+        line-height: 1.7;
+        text-align: justify;
+    }
+
+
+    /* MEMBERSHIP */
+
+    .membership {
+        min-height: auto;
+        flex-direction: column;
+        gap: 18px;
+        padding: 30px 20px;
+    }
+
+    .membership h2 {
+        font-size: 18px;
+        line-height: 1.4;
+    }
+
+    .membership button {
+        min-height: 43px;
+        padding: 11px 16px;
+    }
+
+
+    /* FOOTER */
+
+    .footer {
+        text-align: center;
+        padding-top: 20px;
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px 20px;
+        padding: 0 20px;
+    }
+
+    .footer-column h3 {
+        margin-bottom: 13px;
+        font-size: 10px;
+    }
+
+    .footer-column a {
+        margin-bottom: 9px;
+        font-size: 7px;
+    }
+
+    .footer-bottom {
+        text-align: center;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-top: 25px;
+        padding: 15px;
+        font-size: 8px;
+        line-height: 2;
+    }
+
+    .feedback {
+        display: none;
+    }
+}
+
+
+/* ================= SMALL PHONES ================= */
+
+@media (max-width: 380px) {
+
+    .mobile-navbar {
+        padding: 0 9px;
+    }
+
+    .mobile-icon {
+        width: 23px;
+        font-size: 22px;
+    }
+
+    .mobile-logo strong {
+        font-size: 30px;
+    }
+
+    .hero img {
+        height: 520px;
+    }
+
+    .hero-title {
+        font-size: 17px;
+    }
+
+    .hero-subtitle {
+        font-size: 11px;
+    }
+
+    .section-heading h2 {
+        font-size: 20px;
+    }
+
+    .product-card {
+        flex: 0 0 82vw;
+        min-width: 82vw;
+    }
+
+    .dropped-card,
+    .football-card {
+        flex: 0 0 82vw;
+        min-width: 82vw;
+    }
+
+    .adistar-content {
+        width: 65%;
+        padding-left: 10px;
+        bottom: 25px;
+    }
+
+    .adistar-content h2 {
+        font-size: 29px;
+    }
+
+    .adistar-content p {
+        font-size: 12px;
+    }
+
+    .adistar-content .shop-button {
+        width: 125px;
+        height: 55px;
+        font-size: 9px;
+    }
+
+    .info-section {
+        padding: 40px 18px;
+    }
+
+    .membership h2 {
+        font-size: 16px;
+    }
+}
